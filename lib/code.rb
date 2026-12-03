@@ -1,11 +1,11 @@
 # frozen_string_literal: true
 
 require_relative "code/version"
-require 'ratatui_ruby'
+require "ratatui_ruby"
 
+# Base code module
 module Code
   class Error < StandardError; end
-  # Your code goes here...
 
   def self.call
     RatatuiRuby.init_terminal
