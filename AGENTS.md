@@ -14,7 +14,7 @@ You should follow next rules:
 
 ## Development process
 
-1. Run tests first and verify the result. Tests for new feature should be broken.
+1. Run tests first and verify the result using command `bundle exec rake test`. Tests for new feature should be broken.
 
 2. When implementation is done run tests again. All tests should pass. Never touch tests.
 
@@ -22,7 +22,7 @@ You should follow next rules:
 
 4. The project should have test coverage more then 90%.
 
-5. Always run rubocop to follow the style guide. If you can not follow ask developer to verify rubocop's rules.
+5. Always run rubocop to follow the style guide using command `bundle exec rubocop`. If you can not follow ask developer to verify rubocop's rules.
 
 6. You should never generate rbs files, we work without type signature and type hints.
 
